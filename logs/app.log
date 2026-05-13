@@ -1,0 +1,10 @@
+[INFO] 2026-05-13 02:00:39,815 django.utils.autoreload - Watching for file changes with StatReloader
+[WARNING] 2026-05-13 02:00:56,624 django.request - Method Not Allowed: /products/
+[INFO] 2026-05-13 02:01:03,387 api.views - Inventory list API called
+[INFO] 2026-05-13 02:02:08,022 api.views - Product create API called | SKU: mtn001
+[INFO] 2026-05-13 02:02:08,087 api.views - Product created successfully | SKU: 4
+[INFO] 2026-05-13 02:03:31,159 api.views - Inventory create API called | Product ID: 4
+[INFO] 2026-05-13 02:03:31,207 api.views - Inventory created | Product: 4, Quantity: 200
+[INFO] 2026-05-13 02:03:36,513 api.views - Inventory list API called
+[WARNING] 2026-05-13 13:51:05,988 django.request - Method Not Allowed: /products/
+[INFO] 2026-05-13 13:52:30,486 django.utils.autoreload - C:\Users\2282112\OneDrive - Cognizant\Desktop\Python\Project Series\inventoryLogging\inventoryLogging\settings.py changed, reloading.
